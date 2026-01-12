@@ -1,0 +1,18 @@
+name: drl_comparison
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - jupyter
+  - pip
+  - pip:
+    - torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+    - stable-baselines3[extra]
+    - gymnasium[classic_control,box2d]
+    - numpy
+    - matplotlib
+    - pandas
+    - seaborn
+    - tqdm
+    - tensorboard

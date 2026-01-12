@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.aux
+*.log
+*.synctex.gz
+.DS_Store
+Thumbs.db
+venv/
+env/
+*.zip
+*.pth
+*.ckpt
+logs/
+models/
+results/
+document.*
